@@ -1,11 +1,7 @@
 # Strategic Discovery Map (Module 1)
 
-> **Module 1 · Lab 1.** Repo file `01-product-thinking/strategic-map.md`, part of your submission.
-> Do the lab in the **Module 1 · Lab 1 Guide** (linked from the Module 1 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It's the discovery groundwork behind your `problem-hook.md`.
-
 ## Responses
-- **A feature from the map you could not defend as a priority for a 12-week roadmap:** _(not filled in)_
-- **A feature that looks "correct" but has zero strategic weight:** _(not filled in)_
-- **V3 compared with your Step 1 baseline: what changed, and was it your PM knowledge that forced it to be useful?:** _(not filled in)_
-- **Key takeaway: how does this show the PM thinks while the AI executes?:** _(not filled in)_
+- **Write one feature from the map that, if an engineer asked “why is this a priority for our 12-week roadmap?”, you honestly could not give a strategic answer for.:** The map suggests integrations as a key feature, including smart bottle sync. I can't justify this as a priority for a 12-week roadmap. It's not likely to benefit more than a few users and potentially requires significant work to maintain different integrations across different bottle brands. Other features, like one-tap logging and reminders, will be simpler to implement and have a bigger impact on the user experience.
+- **Write one feature that looks “correct” for the app but has zero strategic weight, you have no idea if it helps the company make money or whether a single user actually asked for it.:** The "history and trends" feature seems to be there mostly because other apps offer something similar. This is a potentially expensive feature to implement that doesn't naturally provide an opportunity to make more money for the business. Users want to see their progress to a goal each day, but do they really want to look back at how much they drank on previous days? Those numbers are divorced from context. A better version of this feature might instead link how much you drank to other health outcomes, like how your smartwatch rated your sleep or energy levels, and this would still likely be a feature for later in the roadmap.
+- **Compare V3 to your Step 1 baseline. What changed, and is the output objectively better, did the AI get smarter, or did your added PM knowledge (JTBD, effort/impact, retention) force it to be useful?:** The output is significantly more detailed, with potential points of tension called out, user needs clearly specified, and feature ideas organized by impact and effort level. Adding PM knowledge and more specifics to the prompt forced the AI to provide a stronger answer.
+- **Key takeaway: how does this prove the PM’s role is to think while the AI’s role is to execute?:** As the PM, you need to provide context and direction to the AI. The AI's job is to organize that information clearly, but it can't and won't supply the knowledge and context that you can. Without that extra effort in the input, the AI's output really isn't useful.
