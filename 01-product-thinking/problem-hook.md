@@ -9,7 +9,7 @@
 2) Mapping tools that help them plan new routes in real time
 3) Spreadsheets or even paper/whiteboards that help them track everything they need to that day in one spot
 4) A competitor's platform that doesn't leave them bogged down by enterprise administrative features they don't care about
-- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** RouteLogic has become too heavy for the people who use it most: frontline dispatchers are already going outside of our platform to manage their fleets, and if we don't do anything, our enterprise customers are going to follow them out the door.
+- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** RouteLogic has become too heavy for the people who use it most: frontline drivers and dispatchers are already running their routes outside our platform, and if we don't do anything, our enterprise customers are going to follow them out the door.
 - **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** Velocity's value comes from putting the frontline job first,  making the most common, time-sensitive tasks fast, while still keeping the enterprise management features in the product, just out of the way of daily work. 
 
 RouteLogic's biggest customer is already trialing a competitor so they can deciding whether RouteLogic is worth the friction. Launching now is crucial to prevent more users and data moving off the platform.
