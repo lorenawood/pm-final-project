@@ -1,48 +1,68 @@
-# Velocity: Future-State Journey for Diego
+# Velocity: Future-State Driver Journey
 
-**Persona:** Diego, veteran delivery driver. 30+ stops a day, phone in one hand, usually at a doorstep.
-**Goal:** Log each stop in a second or two and move on without thinking about the app.
-**Strategy:** Reclaim operational simplicity: strip legacy noise, make the tool fastest for everyday work.
-**Value prop:** Frontline job first. Common tasks are fast; enterprise features stay, just out of the way.
-
-> **Today's workaround:** In the rain with a package in hand, "mark delivered" takes three taps across three screens, so Diego texts his dispatcher instead and keeps a paper manifest as backup.
-
-## Timeline
-
-```
- ROUTE START        ON THE ROAD        AT THE DOORSTEP     END OF ROUTE
- (1)───────────────(2)────────────────(3)─────────────────(4)
- Ready to roll      Live route         One-tap drop        Clean close
- ends paper backup  ends stale routes  ends texting        ends re-keying
-```
-
-## Stages
-
-1. **Ready to roll** (route start)
-   - **User Action:** Taps Start Route from a lean home screen → on the road in seconds.
-   - **Internal State:** Sees "Route saved offline" → trusts the app, leaves paper behind.
-   - **Pain Point Addressed:** Surfaces buried Start Route, caches stops offline → no blank rural routes. *(BUG-2079, BUG-2050)*
-
-2. **Live route** (on the road)
-   - **User Action:** Receives push alert on dispatch reroute → turns the right way immediately.
-   - **Internal State:** Trusts the on-screen route → drives without second-guessing or calling the office.
-   - **Pain Point Addressed:** Reroutes land in seconds, not 15 minutes → no more driving stale routes. *(BUG-2044)*
-
-3. **One-tap drop** (at the doorstep)
-   - **User Action:** Taps once to mark delivered; photo uploads in background → done one-handed.
-   - **Internal State:** Sees instant confirmation → no retakes, no doubt, no texting dispatch.
-   - **Pain Point Addressed:** Replaces three-screen flow, adds upload retry queue → the texting hack becomes pointless. *(BUG-2055, BUG-2061)*
-
-4. **Clean close** (end of route)
-   - **User Action:** Completes final stop; record is already whole → nothing to reconcile.
-   - **Internal State:** Owes dispatch nothing → ends the shift without texts or calls.
-   - **Pain Point Addressed:** Status syncs live to dashboard → dispatchers stop re-keying drivers' messages. *(BUG-2072)*
-
-## Competitive advantages over the manual workaround
-
-1. **Faster than the hack:** One tap beats unlocking, opening SMS, and typing an address.
-2. **One trustworthy record:** Timestamped, geotagged, photo-backed stops restore enterprise reporting accuracy.
-3. **Scales across the fleet:** Zero dispatcher re-keying means one dispatcher covers more drivers.
+**Persona:** The Doorstep Driver, an experienced delivery driver completing dozens of stops a day, often one-handed and outdoors.
+**Goal:** Know the route when it's needed and log each delivery in seconds.
+**Strategy:** Reclaim operational simplicity by stripping away legacy noise so the tool is the fastest way to do everyday work.
+**Value Prop:** Velocity puts the frontline job first. The most common, time-sensitive tasks are fast, and enterprise management features stay in the product but out of the way of daily work.
 
 ---
-*Evidence: UXR-01, 02, 06, 08, 09, 11, 12 · BUG-2044, 2050, 2055, 2061, 2072, 2079*
+
+## Timeline at a Glance
+
+```
+  START OF SHIFT         ON THE ROAD            AT THE DOORSTEP        END OF SHIFT
+  ───────●──────────────────────●──────────────────────●──────────────────────●───────▶
+  1. ROUTE READY         2. STAY ON COURSE      3. ONE-TAP COMPLETE    4. CLEAN HAND-OFF
+
+  Route is the home      Reassignments arrive   One tap + photo,       Every stop already
+  screen, cached         by push alert; local   confirmed "Saved"      synced; nothing to
+  for offline use        overrides remembered   instantly              text or reconcile
+
+  RETIRES:               RETIRES:               RETIRES:               RETIRES:
+  paper manifest,        stale routes,          texting dispatch,      end-of-day calls,
+  morning screenshots    daily re-correcting    photo retakes          stale dashboard
+```
+
+---
+
+## The Four Stages
+
+### 1. Route Ready (Start of Shift)
+- **User Action:** Opens app; today's route is the home screen → no menu hunting.
+- **Internal State:** Confident before leaving the depot → no paper manifest or screenshot needed.
+- **Pain Point Addressed:** Stop list cached offline on load → dead zones never blank the route.
+
+*Evidence: BUG-2050, BUG-2079, UXR-06, UXR-11, UXR-12*
+
+### 2. Stay on Course (On the Road)
+- **User Action:** Gets a push alert when dispatch reassigns → turns before going the wrong way.
+- **Internal State:** Trusts the route on screen → stops second-guessing and overriding from memory.
+- **Pain Point Addressed:** Changes arrive immediately; local overrides saved → no repeating the same corrections every day.
+
+*Evidence: BUG-2044, BUG-2068, UXR-02, UXR-05*
+
+### 3. One-Tap Complete (At the Doorstep)
+- **User Action:** Taps "Delivered" once and takes the photo → stop closed while still holding the package.
+- **Internal State:** Sees an instant "Saved" confirmation → takes one photo and moves on.
+- **Pain Point Addressed:** Three screens become one tap; photos queue and retry → no silent failures.
+
+*Evidence: BUG-2055, BUG-2061, UXR-01, UXR-07*
+
+### 4. Clean Hand-off (End of Shift)
+- **User Action:** Finishes the last stop and leaves → nothing to text, call or reconcile.
+- **Internal State:** Done means done → no lingering "did that save?" doubt.
+- **Pain Point Addressed:** Completions sync live → dispatcher board and admin reports stay accurate.
+
+*Evidence: BUG-2072, UXR-09, UXR-10*
+
+---
+
+## Competitive Advantages Over the Manual Workaround
+
+1. **One source of truth.** A single record replaces texts, paper and screenshots, and dispatch and reports see the same data.
+2. **Faster than the workaround.** One tap beats texting dispatch, which means switching apps, typing and waiting for a reply. One photo, confirmed, replaces repeated retakes.
+3. **Proof that holds up.** Confirmed photos and saved local knowledge survive disputes, shift changes and staff turnover.
+
+---
+
+*Note: the future-state targets in this journey ("immediately," "instant," "one tap") are design goals and haven't been validated. The evidence references point to the current-state pain each stage addresses.*
