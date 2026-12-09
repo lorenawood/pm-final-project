@@ -1,15 +1,20 @@
 # Competitive Analysis & Journey Map (Module 2)
 
 ## Responses
-- **Role, who are you solving for? (the specific user segment or profile):** Diego, a delivery driver with several years' experience who runs 30+ stops a day and uses the app on a phone in one hand, usually standing at a doorstep.
-- **Goal, what is this user ultimately trying to achieve?:** To log each stop in a second or two and move on without having to think about the app.
-- **Friction, the main barrier (moment of misery) stopping them from succeeding:** Diego is standing in the rain with a package in one hand, and marking the stop delivered takes three taps across three screens. The app is too heavy for its most basic job, so he works around it.
-- **External tools, the outside platforms or tools the user is forced to use:** his phone's SMS app (stated directly in UXR-01), plus a paper manifest as backup (five of seven drivers in UXR-12 carry one).
-- **The process, the 3 to 5 manual steps the user takes to get the job done:** 1. Diego drops off the package and skips the three-screen "mark delivered" flow.
-2. He sends his dispatcher a text, either right away or in a batch at the end of a run (e.g. "14 Elm St done").
-3. He ticks the stop off on his paper manifest so he knows where he is if the app crashes or loses his route (BUG-2031).
-4. The dispatcher reads the text and updates the stop by hand on the dashboard, or leaves it.
-5. Drop off confirmations are logged late or not at all, making reporting features downstream less reliable.
-- **Core frustration, the exact moment the process feels most “broken”:** The core frustration is the "mark delivered" button -- something Diego needs to use multiple times a day, every day -- isn't easy to access. It's such a cause of frustration that he doesn't even try to do it anymore.
+- **Role, who are you solving for? (the specific user segment or profile):** An experienced delivery driver who completes dozens of stops a day, often one-handed and outdoors.
+- **Goal, what is this user ultimately trying to achieve?:** To know their route as they need it, and to log each delivery in seconds without the app slowing them down.
+- **Friction, the main barrier (moment of misery) stopping them from succeeding:** Standing at a doorstep in the rain with a package in one hand, the driver has to tap through three screens to mark one stop delivered (BUG-2055). They give up and text their dispatcher instead.
+- **External tools, the outside platforms or tools the user is forced to use:** - Texting the dispatcher instead of marking stops delivered in the app
+- Carrying a paper manifest (UXR-12) "just in case the app dies."
+- Screenshotting the route every morning (UXR-06) because offline mode can't load the stop list (BUG-2050).
+- Calling the office to have stops read aloud (UXR-03) when an app crash wipes their route
+- Overriding route optimization from memory (UXR-05) because it ignores road closures and loading-dock access (BUG-2068).
+- **The process, the 3 to 5 manual steps the user takes to get the job done:** 1) Before the shift: build a backup. Print or copy a paper manifest, or screenshot the route (UXR-12, UXR-06).
+2) On the road: follow their own judgment, not the app's route. Override the suggested route where they know about closures or access points (UXR-05).
+3) At the doorstep: skip the three-screen flow. Text the dispatcher that the stop is done instead of tapping through to mark it delivered (UXR-01, BUG-2055).
+4) Take the proof-of-delivery photo, then take it again. With no confirmation that the upload worked, retake it until they feel sure (UXR-07).
+- **Core frustration, the exact moment the process feels most “broken”:** The core frustration for the driver is being unable quickly log a stop as completed. The "mark delivered" button -- something they need to use multiple times a day, every day -- isn't easy to access, and they have no confirmation that the proof-of-delivery photos they took were uploaded.
 - **The evidence, a specific quote or behavior from the research that proves this:** "To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead."
+
+Bug-2061: Proof-of-delivery photo upload fails silently on weak signal (~35% failure); no retry queue, no success confirmation.
 - **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://github.com/lorenawood/pm-final-project/blob/main/02-discovery/Velocity%20Future%20State%20Journey.md
