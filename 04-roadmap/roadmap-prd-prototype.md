@@ -7,7 +7,12 @@
 - **Guardrail metric (M3), what must not drop or break:** Power User sessions per week must not fall more than 5% from 4.8. They are our highest-value segment.
 
 ## Scan the backlog & set a human baseline
-- **My instinctive “quick wins” before touching the AI (2 to 3 feature IDs + why):** A4, Mood-Based Entry Point
+- **My instinctive “quick wins” before touching the AI (2 to 3 feature IDs + why):**
+
+A1, Spotlight Curated Rail
+- This directly stops endless scrolling and provides a curated list of titles chosen by real people, which speaks to needs named across user groups.
+
+A4, Mood-Based Entry Point
 - This seems like a quick and easy way to add a sense of curation to the user's experience, and reduce overwhelm caused by the massive library
 
 A2, “Why You’ll Love This” Label
