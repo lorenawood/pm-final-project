@@ -3,7 +3,7 @@
 ## Responses
 - **Role, who are you solving for? (the specific user segment or profile):** A viewer who cares about quality and trusts a personal recommendation over an algorithm.
 - **Goal, what is this user ultimately trying to achieve?:** They want a few well-chosen suggestions that reflect their taste.
-- **Friction, the main barrier (moment of misery) stopping them from succeeding:** They watch one action film and get three more action sequels in return, which tells them the service sees a genre, not a person. They start looking to friends or a competitor's hand-picked suggestions instead.
+- **Friction, the main barrier (moment of misery) stopping them from succeeding:** They scroll for 20 minutes and can't find anything they want to watch. They watch one action film and get three more action sequels in return, which tells them the service sees a genre, not a person. They start looking to friends or a competitor's hand-picked suggestions instead.
 - **External tools, the outside platforms or tools the user is forced to use:** Group chats with friends to ask for recommendations from human beings whose taste they trust, Letterboxd and Google to find films that fit a certain mood or feeling, and competitors that offer curated selections.
 - **The process, the 3 to 5 manual steps the user takes to get the job done:** 1. Give up on the app. "Because you watched" keeps offering more of the same, and the watch list they were building on their phone doesn't sync to their TV, so they stop browsing StreamLine.
 2. Look elsewhere. They text friends for ideas, Google suggestions and browse Letterboxd lists.
